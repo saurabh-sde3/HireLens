@@ -1,0 +1,22 @@
+Senior Backend Engineer (Python)
+Location: Bengaluru, India (Hybrid)
+
+About the role
+We are hiring a Senior Backend Engineer to build the APIs behind our payments platform.
+
+Responsibilities
+Design and build scalable REST APIs and microservices
+Own services in production on AWS
+Mentor junior engineers
+
+Requirements
+5+ years of experience in backend development
+Strong Python and Django or FastAPI
+PostgreSQL and Redis
+AWS and Docker
+Bachelor's degree in Computer Science or equivalent
+
+Nice to have
+Kubernetes
+Kafka
+Experience with Terraform is a plus

@@ -1,0 +1,15 @@
+Rahul Verma
+rahul.v@example.com
++91 91234 56789
+
+Software Developer with 3 years of experience.
+
+Experience
+Software Developer, Infosys    Mar 2022 - Present
+- Java and Spring Boot services, MySQL
+- Some Python scripting for automation
+
+Skills: Java, Spring Boot, MySQL, Python, Git
+
+Education
+B.Sc Computer Science, 2021

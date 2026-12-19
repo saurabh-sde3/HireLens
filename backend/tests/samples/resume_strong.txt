@@ -1,0 +1,17 @@
+Priya Sharma
+priya.sharma@example.com | +91 98765 43210 | Bengaluru
+
+Summary
+Backend engineer with 7 years of experience building Python services on AWS.
+
+Experience
+Senior Software Engineer, Acme Payments    Jan 2021 - Present
+- Built FastAPI microservices handling 2M requests/day on AWS (ECS, Lambda)
+- PostgreSQL schema design, Redis caching, Kafka event streams
+- Docker and Kubernetes deployments with Terraform
+
+Software Engineer, ShopKart    Jun 2017 - Dec 2020
+- Django REST APIs, PostgreSQL, Celery
+
+Education
+B.Tech in Computer Science, IIT Delhi, 2017
