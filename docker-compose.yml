@@ -1,0 +1,31 @@
+# Local development: database + API (with the worker running inside it).
+# Then run the web app with:  cd frontend && npm install && npm run dev
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: hirelens
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 3s
+      retries: 20
+
+  api:
+    build: ./backend
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      HIRELENS_DATABASE_URL: postgresql+psycopg://postgres:postgres@db:5432/hirelens
+      HIRELENS_SECRET_KEY: local-dev-secret-key-change-me-0123456789
+      HIRELENS_RUN_WORKER_IN_PROCESS: "true"
+      HIRELENS_AI_PROVIDER: ${HIRELENS_AI_PROVIDER:-heuristic}
+      HIRELENS_LOCAL_STORAGE_DIR: /app/data/uploads
+    ports: ["8000:8000"]
+    volumes: [uploads:/app/data]
+
+volumes:
+  pgdata:
+  uploads:

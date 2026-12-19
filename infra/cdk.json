@@ -1,0 +1,12 @@
+{
+  "app": "python3 app.py",
+  "context": {
+    "region": "ap-south-1",
+    "appUrl": "",
+    "emailFrom": "",
+    "requireEmailVerification": "false",
+    "bedrockModelId": "anthropic.claude-opus-5-5",
+    "bedrockRegion": "",
+    "envName": "prod"
+  }
+}
