@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# HireLens
+node_modules/
+frontend/dist/
+backend/data/
+infra/cdk.out/
+.env
